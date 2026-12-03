@@ -3,223 +3,298 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Главная страница</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Данил Клец — Full-stack Developer</title>
+    <meta name="description"
+        content="Портфолио Full-stack разработчика: C#, ASP.NET, PHP, Node.js, React, Vue. Опыт работы, проекты и контакты.">
+    <meta name="theme-color" content="#0b0d12">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap&subset=cyrillic"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
-<body>
-    <header>
-        <nav class="navbar navbar-expand-lg bg-primary">
-            <div class="container">
-                <a class="navbar-brand text-white" href="#">Портфолио</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link active text-white" aria-current="page" href="#">Главная</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+<body class="portfolio">
+    <header class="site-header" id="top">
+        <nav class="nav container">
+            <a class="nav__brand" href="#top"><span class="nav__dot"></span><span>danilklec<span class="muted">.dev</span></span></a>
+            <button class="nav__toggle" type="button" aria-label="Открыть меню" aria-expanded="false"
+                aria-controls="navMenu">
+                <i class="bi bi-list"></i>
+            </button>
+            <ul class="nav__links" id="navMenu">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#experience">Опыт</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact" class="nav__cta">Связаться</a></li>
+            </ul>
         </nav>
-
     </header>
 
-    <main class="container my-4">
-        <section class="hero text-center">
-            <div class="avatar">
-                <img src="images/hero.jpg" alt="Hero Image">
+    <main>
+        <!-- Hero -->
+        <section class="hero-v2 container">
+            <div class="hero-v2__text reveal">
+                <span class="eyebrow"><span class="pulse"></span>Открыт к новым проектам</span>
+                <h1>Привет! Я <span class="gradient-text">Full&#8209;stack Developer</span></h1>
+                <p class="lead">Создаю красивые и интерактивные сайты для портфолио и бизнеса — от бэкенда на C#,
+                    PHP и Node.js до интерфейсов на React и Vue.</p>
+                <div class="hero-v2__actions">
+                    <a href="#projects" class="btn-v2 btn-v2--primary">Смотреть проекты <i
+                            class="bi bi-arrow-right"></i></a>
+                    <a href="#contact" class="btn-v2 btn-v2--ghost">Контакты</a>
+                </div>
+                <ul class="hero-v2__stack" aria-label="Основной стек">
+                    <li>C#</li>
+                    <li>ASP.NET</li>
+                    <li>PHP</li>
+                    <li>Node.js</li>
+                    <li>React</li>
+                    <li>Vue</li>
+                </ul>
             </div>
-            <h1>Привет! Я Full-stack Developer</h1>
-            <p>Создаю красивые и интерактивные сайты для портфолио и бизнеса</p>
+            <div class="hero-v2__photo reveal">
+                <div class="avatar-v2">
+                    <img src="images/hero.jpg" alt="Фото Данила Клеца" width="320" height="320">
+                </div>
+                <div class="floating-card floating-card--top">
+                    <i class="bi bi-calendar-check"></i>
+                    <div><strong>3+ года</strong><span>коммерческого опыта</span></div>
+                </div>
+                <div class="floating-card floating-card--bottom">
+                    <i class="bi bi-code-slash"></i>
+                    <div><strong>Full-stack</strong><span>от БД до UI</span></div>
+                </div>
+            </div>
         </section>
 
         <!-- О себе -->
-        <section id="about" class="container text-center">
-            <h2>Обо мне</h2>
-            <p>Я разрабатываю сайты с использованием C#, PHP, JS, AngularJS, React и современных фреймворков. Люблю
-                чистый код и интересные анимации.</p>
-        </section>
-
-        <section id="skills" class="container my-5">
-            <h2 class="text-center mb-4">Навыки</h2>
-            <div class="row">
-                <div class="col-md-6 mb-3">
-                    <label>C#</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-success" role="progressbar" style="width: 90%;" aria-valuenow="90"
-                            aria-valuemin="0" aria-valuemax="100">Advanced</div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label>SQL</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-info" role="progressbar" style="width: 85%;" aria-valuenow="85"
-                            aria-valuemin="0" aria-valuemax="100">Advanced</div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label>AngularJS</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-primary" role="progressbar" style="width: 80%;" aria-valuenow="70"
-                            aria-valuemin="0" aria-valuemax="100">Intermediate</div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label>React</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-warning" role="progressbar" style="width: 70%;" aria-valuenow="75"
-                            aria-valuemin="0" aria-valuemax="100">Intermediate</div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label>JavaScript</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-secondary" role="progressbar" style="width: 75%;" aria-valuenow="75"
-                            aria-valuemin="0" aria-valuemax="100">Intermediate</div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label>Docker</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-dark" role="progressbar" style="width: 60%;" aria-valuenow="60"
-                            aria-valuemin="0" aria-valuemax="100">Junior-Intermediate</div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label>Git</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-danger" role="progressbar" style="width: 80%;" aria-valuenow="80"
-                            aria-valuemin="0" aria-valuemax="100">Intermediate</div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label>PHP</label>
-                    <div class="progress">
-                        <div class="progress-bar bg-info" role="progressbar" style="width: 40%;" aria-valuenow="40"
-                            aria-valuemin="0" aria-valuemax="100">Beginner</div>
-                    </div>
-                </div>
+        <section id="about" class="section container">
+            <div class="section__head reveal">
+                <span class="section__num">01</span>
+                <h2>Обо мне</h2>
+            </div>
+            <div class="about-grid">
+                <p class="about-text reveal">Я разрабатываю сайты с использованием C#, PHP, JS, Node.js, AngularJS,
+                    React, Vue и современных фреймворков. Люблю чистый код и интересные анимации.</p>
+                <ul class="facts reveal">
+                    <li><span class="facts__num">2</span><span>компании</span></li>
+                    <li><span class="facts__num">3+</span><span>года опыта</span></li>
+                    <li><span class="facts__num">5+</span><span>человек в команде</span></li>
+                </ul>
             </div>
         </section>
 
-        <section id="experience" class="container my-5">
-            <h2 class="text-center mb-4">Опыт работы</h2>
-
-            <div class="timeline">
-                <div class="timeline-item mb-4">
-                    <h5>IntelectSoft <span class="text-muted float-end">Июль 2025 - настоящее время (Кишинев)</span>
-                    </h5>
-                    <p><strong>Full-stack Developer</strong></p>
-                    <ul>
-                        <li>Разработка сайтов на ASP.Net MVC, Blazor</li>
-                        <li>Внедрение React для веб-интерфейсов</li>
-                        <li>Создание проектов с нуля до готового продукта</li>
-                        <li>Работа с клиентскими задачами и релизами</li>
-                    </ul>
-                </div>
-
-                <div class="timeline-item mb-4">
-                    <h5>IT-Trend <span class="text-muted float-end">Февраль 2022 - Июнь 2025 (Тирасполь)</span></h5>
-                    <p><strong>Full-stack Developer</strong></p>
-                    <ul>
-                        <li>Исправление багов и выполнение задач любого масштаба</li>
-                        <li>Работа как в одиночку, так и в команде 5+ человек</li>
-                        <li>Релизы и рефакторинг существующей системы</li>
-                        <li>Полная переработка и оптимизация функционала</li>
-                    </ul>
-                </div>
+        <!-- Навыки -->
+        <section id="skills" class="section container">
+            <div class="section__head reveal">
+                <span class="section__num">02</span>
+                <h2>Навыки</h2>
             </div>
+
+            <div class="skills-grid">
+                <article class="skill-group reveal">
+                    <h3><i class="bi bi-hdd-stack"></i> Backend</h3>
+                    <ul class="skill-list">
+                        <li class="skill" style="--level: 90%">
+                            <div class="skill__row"><span>C#</span><span class="skill__lvl">Advanced</span></div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                        <li class="skill" style="--level: 85%">
+                            <div class="skill__row"><span>SQL</span><span class="skill__lvl">Advanced</span></div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                        <li class="skill skill--new" style="--level: 65%">
+                            <div class="skill__row"><span>Node.js</span><span class="skill__lvl">Intermediate</span>
+                            </div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                        <li class="skill" style="--level: 40%">
+                            <div class="skill__row"><span>PHP</span><span class="skill__lvl">Beginner</span></div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="skill-group reveal">
+                    <h3><i class="bi bi-window-stack"></i> Frontend</h3>
+                    <ul class="skill-list">
+                        <li class="skill" style="--level: 80%">
+                            <div class="skill__row"><span>AngularJS</span><span class="skill__lvl">Intermediate</span>
+                            </div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                        <li class="skill" style="--level: 75%">
+                            <div class="skill__row"><span>JavaScript</span><span
+                                    class="skill__lvl">Intermediate</span></div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                        <li class="skill" style="--level: 70%">
+                            <div class="skill__row"><span>React</span><span class="skill__lvl">Intermediate</span>
+                            </div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                        <li class="skill skill--new" style="--level: 65%">
+                            <div class="skill__row"><span>Vue</span><span class="skill__lvl">Intermediate</span></div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="skill-group reveal">
+                    <h3><i class="bi bi-tools"></i> Инструменты</h3>
+                    <ul class="skill-list">
+                        <li class="skill" style="--level: 80%">
+                            <div class="skill__row"><span>Git</span><span class="skill__lvl">Intermediate</span></div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                        <li class="skill" style="--level: 60%">
+                            <div class="skill__row"><span>Docker</span><span
+                                    class="skill__lvl">Junior-Intermediate</span></div>
+                            <div class="skill__bar"><span></span></div>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Опыт -->
+        <section id="experience" class="section container">
+            <div class="section__head reveal">
+                <span class="section__num">03</span>
+                <h2>Опыт работы</h2>
+            </div>
+
+            <ol class="timeline-v2">
+                <li class="timeline-v2__item reveal">
+                    <div class="timeline-v2__meta">
+                        <span class="timeline-v2__date">Июль 2025 — настоящее время</span>
+                        <span class="timeline-v2__place"><i class="bi bi-geo-alt"></i> Кишинев</span>
+                    </div>
+                    <div class="timeline-v2__body">
+                        <h3>IntelectSoft <span class="badge-v2 badge-v2--live">сейчас</span></h3>
+                        <p class="timeline-v2__role">Full-stack Developer</p>
+                        <ul>
+                            <li>Разработка сайтов на ASP.Net MVC, Blazor</li>
+                            <li>Внедрение React для веб-интерфейсов</li>
+                            <li>Создание проектов с нуля до готового продукта</li>
+                            <li>Работа с клиентскими задачами и релизами</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="timeline-v2__item reveal">
+                    <div class="timeline-v2__meta">
+                        <span class="timeline-v2__date">Февраль 2022 — Июнь 2025</span>
+                        <span class="timeline-v2__place"><i class="bi bi-geo-alt"></i> Тирасполь</span>
+                    </div>
+                    <div class="timeline-v2__body">
+                        <h3>IT-Trend</h3>
+                        <p class="timeline-v2__role">Full-stack Developer</p>
+                        <ul>
+                            <li>Исправление багов и выполнение задач любого масштаба</li>
+                            <li>Работа как в одиночку, так и в команде 5+ человек</li>
+                            <li>Релизы и рефакторинг существующей системы</li>
+                            <li>Полная переработка и оптимизация функционала</li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
         </section>
 
         <!-- Проекты -->
-        <section id="projects" class="container cards">
-            <div class="card project-card shadow-sm">
-                <div class="card-body">
-                    <h5 class="card-title">Проект 1</h5>
-                    <p class="card-text">Сайт для онлайн-магазина с корзиной и платежной системой, уведомлением через
-                        Telegram.</p>
-                    <p class="technologies">
-                        <span class="badge bg-primary">ASP Net Core MVC</span>
-                        <span class="badge bg-primary">Blazor</span>
-                        <span class="badge bg-primary">Ef Core</span>
-                        <span class="badge bg-primary">MySql</span>
-                        <span class="badge bg-primary">EntityFramework</span>
-                    </p>
-                    <a href="https://github.com/DanilKlec/OnlineMarket" target="_blank"
-                        class="btn btn-outline-primary btn-sm">Посмотреть</a>
-                </div>
+        <section id="projects" class="section container">
+            <div class="section__head reveal">
+                <span class="section__num">04</span>
+                <h2>Проекты</h2>
             </div>
-            <div class="card project-card shadow-sm">
-                <div class="card-body">
-                    <h5 class="card-title">Проект 2</h5>
-                    <p class="card-text">Сайт для университета с новостной лентой и своим функционалом.</p>
-                    <p class="technologies">
-                        <span class="badge bg-primary">ASP Net Core MVC</span>
-                        <span class="badge bg-primary">Blazor</span>
-                        <span class="badge bg-primary">Ef Core</span>
-                        <span class="badge bg-primary">MySql</span>
-                        <span class="badge bg-primary">EntityFramework</span>
-                    </p>
-                    <a href="https://github.com/DanilKlec/NewsStore" target="_blank"
-                        class="btn btn-outline-primary btn-sm">Посмотреть</a>
-                </div>
-            </div>
-            <div class="card project-card shadow-sm">
-                <div class="card-body">
-                    <h5 class="card-title">Проект 1</h5>
-                    <p class="card-text">JiraLight - кроссплатформенное приложение, пока реализация для Desktop.
-                        Основная задача контроль своих задач и проектов.
-                    </p>
-                    <p class="technologies">
-                        <span class="badge bg-primary">ASP Net Core MVC</span>
-                        <span class="badge bg-primary">WPF</span>
-                        <span class="badge bg-primary">MySql</span>
-                        <span class="badge bg-primary">Avalonia</span>
-                    </p>
-                    <a href="https://github.com/DanilKlec/JiraLight" target="_blank"
-                        class="btn btn-outline-primary btn-sm">Посмотреть</a>
-                </div>
+
+            <div class="projects-grid">
+                <a class="project reveal" href="https://github.com/DanilKlec/OnlineMarket" target="_blank"
+                    rel="noopener">
+                    <div class="project__top">
+                        <i class="bi bi-bag project__icon"></i>
+                        <i class="bi bi-arrow-up-right project__arrow"></i>
+                    </div>
+                    <h3>OnlineMarket</h3>
+                    <p>Сайт для онлайн-магазина с корзиной и платежной системой, уведомлением через Telegram.</p>
+                    <ul class="tags">
+                        <li>ASP Net Core MVC</li>
+                        <li>Blazor</li>
+                        <li>Ef Core</li>
+                        <li>MySql</li>
+                        <li>EntityFramework</li>
+                    </ul>
+                </a>
+
+                <a class="project reveal" href="https://github.com/DanilKlec/NewsStore" target="_blank"
+                    rel="noopener">
+                    <div class="project__top">
+                        <i class="bi bi-newspaper project__icon"></i>
+                        <i class="bi bi-arrow-up-right project__arrow"></i>
+                    </div>
+                    <h3>NewsStore</h3>
+                    <p>Сайт для университета с новостной лентой и своим функционалом.</p>
+                    <ul class="tags">
+                        <li>ASP Net Core MVC</li>
+                        <li>Blazor</li>
+                        <li>Ef Core</li>
+                        <li>MySql</li>
+                        <li>EntityFramework</li>
+                    </ul>
+                </a>
+
+                <a class="project reveal" href="https://github.com/DanilKlec/JiraLight" target="_blank"
+                    rel="noopener">
+                    <div class="project__top">
+                        <i class="bi bi-kanban project__icon"></i>
+                        <i class="bi bi-arrow-up-right project__arrow"></i>
+                    </div>
+                    <h3>JiraLight</h3>
+                    <p>Кроссплатформенное приложение, пока реализация для Desktop. Основная задача — контроль своих
+                        задач и проектов.</p>
+                    <ul class="tags">
+                        <li>ASP Net Core MVC</li>
+                        <li>WPF</li>
+                        <li>MySql</li>
+                        <li>Avalonia</li>
+                    </ul>
+                </a>
             </div>
         </section>
 
         <!-- Контакты -->
-        <section id="contact" class="container text-center my-5">
-            <h2 class="mb-4">Контакты</h2>
-            <div class="d-flex justify-content-center gap-4">
-                <!-- LinkedIn -->
-                <a href="https://www.linkedin.com/in/danilklec" target="_blank"
-                    class="text-decoration-none text-dark fs-2">
-                    <i class="bi bi-linkedin"></i>
-                </a>
-                <!-- GitHub -->
-                <a href="https://github.com/DanilKlec" target="_blank" class="text-decoration-none text-dark fs-2">
-                    <i class="bi bi-github"></i>
-                </a>
-                <!-- Email -->
-                <a href="mailto:danilklec@mail.com" class="text-decoration-none text-dark fs-2">
-                    <i class="bi bi-envelope-fill"></i>
-                </a>
-                <!-- Telegram -->
-                <a href="https://t.me/danilklec" target="_blank" class="text-decoration-none text-dark fs-2">
-                    <i class="bi bi-telegram"></i>
-                </a>
+        <section id="contact" class="section container">
+            <div class="contact-card reveal">
+                <span class="section__num">05</span>
+                <h2>Давайте поработаем вместе</h2>
+                <p>Открыт к предложениям и интересным задачам. Пишите в любой удобный канал.</p>
+                <div class="contact-links">
+                    <a href="https://www.linkedin.com/in/danilklec" target="_blank" rel="noopener"
+                        aria-label="LinkedIn"><i class="bi bi-linkedin"></i><span>LinkedIn</span></a>
+                    <a href="https://github.com/DanilKlec" target="_blank" rel="noopener" aria-label="GitHub"><i
+                            class="bi bi-github"></i><span>GitHub</span></a>
+                    <a href="mailto:danilklec@mail.com" aria-label="Email"><i
+                            class="bi bi-envelope-fill"></i><span>Email</span></a>
+                    <a href="https://t.me/danilklec" target="_blank" rel="noopener" aria-label="Telegram"><i
+                            class="bi bi-telegram"></i><span>Telegram</span></a>
+                </div>
             </div>
         </section>
-
     </main>
 
-    <footer class="bg-light text-center p-3 mt-auto">
-        <p>&copy; 2025 Мой сайт</p>
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <p>&copy; <span id="year">2025</span> Данил Клец</p>
+            <a href="#top">Наверх <i class="bi bi-arrow-up"></i></a>
+        </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="scripts/script.js"></script>
+    <script src="scripts/main.js"></script>
 </body>
 
 </html>
